@@ -2,7 +2,7 @@
 <h3 align="center">B.Tech CSE (AI/ML) • Builder • Research Enthusiast</h3>
 
 <p align="center">
-I build tools for learning, verification, and the gap between "looks right" and "can prove it."
+I build tools for learning, verification and the gap between "looks right" and "can prove it."
 </p>
 
 <p align="center">
