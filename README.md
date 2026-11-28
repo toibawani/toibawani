@@ -17,7 +17,7 @@ Most of what's here starts from the same place: the parts of learning that felt 
 
 ---
 
-## Learning and other
+## Learning 
 
 <table>
 <tr>
